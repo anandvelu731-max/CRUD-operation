@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>CRUD Operation</title>
+
+<link rel="stylesheet" href="table.css">
+
+</head>
+
+<body>
+
+<script>
+
+if (localStorage.getItem("login") !== "true") 
+{
+    window.location.href = "tablelogin.html";
+}
+</script>
+
+<h1>Student Details</h1>
+
+<div class="form-container">
+
+<input id="inp1" type="text" required placeholder="Student Name">
+
+<input id="inp2" type="number" placeholder="Student ID">
+
+<input id="inp3" type="text" placeholder="City">
+
+<input id="inp4" type="text" placeholder="Language">
+
+<button onclick="change()">Save Student</button>
+
+</div>
+
+<table>
+
+<tr>
+
+<th>Name</th>
+<th>ID</th>
+<th>City</th>
+<th>Language</th>
+<th>Edit</th>
+<th>Delete</th>
+
+</tr>
+
+<tbody id="tab">
+
+</tbody>
+
+</table>
+<button onclick="logout()">Logout</button>
+
+<script src="table.js"></script>
+
+</body>
+
+</html>
